@@ -6,11 +6,11 @@
 
 > Proyecto de práctica: Aplicación de Recetas de Bebidas con IA
 
-> Aplicación creada con React + TypeScript + Vite + TailwindCSS + Zod + Zustand.
+> Aplicación creada con React + TypeScript + Vite + TailwindCSS + React Router + Zod + Zustand.
 
 ## Contenido
 
-- ✅ Frontend Stack: **React + TypeScript + Vite + TailwindCSS + Zod + Zustand.**
+- ✅ Frontend Stack: **React + TypeScript + Vite + TailwindCSS + React Router + Zod + Zustand.**
 - ✅ Gestor de paquetes: **pnpm**
 
 ---
